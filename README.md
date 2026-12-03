@@ -1,21 +1,40 @@
-# CATIS Framework
+# CATIS Framework — Copyright and Licence Notice
 
-I kept running into the same problem from different angles over the years: the people securing an application, the people running the network under it, and whoever owns the connected devices at the edge almost never plan together. That gap between them is usually where things go wrong.
+**CATIS (Converged Application-Transport-IoT Security Framework)**
 
-CATIS is what I've been building to deal with that. It's a six-function approach — Govern, Map, Validate, Secure, Detect & Respond, Sustain — for treating that handoff as one thing to manage, instead of three separate jobs done by three separate teams. It isn't meant to replace the standards you're probably already using, like NIST CSF, IEC 62351, or ISO 27001. It sits on top of them and tries to close a specific gap those standards leave open.
+Copyright © 2026 Haroon Yousaf. All rights reserved except as granted by the licence below.
 
-## What's here
+## Licence
 
-`CATIS_Framework_v2.5.pdf` has the full write-up: the six functions, a diagram of how it's structured, a look at where NISTIR 7628 and IEC 62351 fall short and how CATIS answers those specific gaps, a table mapping CATIS to standards you'd recognize, a few sector examples (health, power, manufacturing, financial services), and a glossary at the end for anyone who doesn't want to look up every acronym.
+CATIS, including its framework documents, presentations, diagrams and related materials in this repository, is licensed under the
+**Creative Commons Attribution 4.0 International Public License (CC BY 4.0)**.
 
-## Who I am
+- Licence summary: https://creativecommons.org/licenses/by/4.0/
+- Full legal code: see the `LICENSE` file in this repository (unmodified CC BY 4.0 text).
 
-I'm Haroon Yousaf. I've spent the last 16+ years doing hands-on network, datacenter, transport, and security engineering work. I hold CCIE #33320 (Service Provider) and an MSc in Network Systems from the University of Sunderland.
+You are free to share and adapt CATIS for any purpose, including commercially, provided you give appropriate credit, link to the licence,
+and indicate if changes were made.
 
-## Where this stands
+## Requested attribution
 
-This is mine — a personal framework, not something certified or officially adopted anywhere yet. I'm sharing it because I'd rather have it read and picked apart by people who know this space than sit on my drive. If you've got feedback, disagree with part of it, or want to build on it, I'd genuinely like to hear from you.
+Under Section 3(a)(1)(A)(i) of the licence, the licensor requests that credit be given in this form:
 
-## License
+> CATIS (Converged Application-Transport-IoT Security Framework) by Haroon Yousaf, licensed under CC BY 4.0.
+> Source: https://github.com/hyosaftrustme/CATIS-Framework
 
-The CATIS Framework is not freely available. Experimental use by individuals or organizations is permitted solely under a signed mutual agreement or at the sole discretion of the creator.
+Suggested citation:
+
+> Yousaf, H. (2026). *CATIS: A Converged Application-Transport-IoT Security Framework.* https://github.com/hyosaftrustme/CATIS-Framework
+
+## No endorsement
+
+Use of CATIS does not imply that the author, or any organisation named in or related to the materials, endorses the user or the use.
+References to standards or organisations (for example NIST, IEC, NERC) are for mapping and comparison only and do not indicate endorsement of CATIS.
+
+## Warranty
+
+CATIS is provided as-is, without warranty of any kind. See Section 5 of the licence.
+
+## Short line for documents and slides
+
+> © 2026 Haroon Yousaf. CATIS is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
